@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="bg">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ReWear Europe | C2C & B2C Fashion Marketplace</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="ReWear Europe">
+        <span class="brand-mark">RW</span>
+        <span>ReWear Europe</span>
+      </a>
+      <nav class="desktop-nav" aria-label="Основна навигация">
+        <a href="#market">Пазар</a>
+        <a href="#sell">Продай</a>
+        <a href="#trust">Сигурност</a>
+        <a href="#admin">Админ</a>
+      </nav>
+      <div class="header-actions">
+        <select aria-label="Език">
+          <option>BG</option>
+          <option>EN</option>
+          <option>DE</option>
+          <option>FR</option>
+        </select>
+        <select aria-label="Валута">
+          <option>EUR</option>
+          <option>BGN</option>
+          <option>RON</option>
+          <option>PLN</option>
+        </select>
+        <button class="icon-button" aria-label="Профил">◎</button>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-label="ReWear Europe">
+        <img src="assets/marketplace-hero.png" alt="Подредени дрехи, пратки и мобилен моден пазар" />
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <p class="eyebrow">C2C + B2C fashion marketplace for Europe</p>
+          <h1>ReWear Europe</h1>
+          <p class="hero-copy">
+            Безопасен онлайн пазар за нови и pre-loved дрехи, с проверени продавачи,
+            защитени плащания и доставки в Европейския съюз.
+          </p>
+          <div class="hero-actions">
+            <a class="primary-action" href="#market">Разгледай дрехи</a>
+            <a class="secondary-action" href="#sell">Започни продажба</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="quick-stats" aria-label="Ключови възможности">
+        <div>
+          <strong>27</strong>
+          <span>EU пазара</span>
+        </div>
+        <div>
+          <strong>SCA</strong>
+          <span>защитени плащания</span>
+        </div>
+        <div>
+          <strong>DHL · Speedy</strong>
+          <span>доставка и връщане</span>
+        </div>
+        <div>
+          <strong>GDPR</strong>
+          <span>лични данни</span>
+        </div>
+      </section>
+
+      <section class="section two-column" id="market">
+        <div class="section-heading">
+          <p class="eyebrow">Marketplace</p>
+          <h2>Нови находки и проверени препродажби</h2>
+        </div>
+        <div class="market-controls" aria-label="Филтри">
+          <button class="filter active" data-filter="all">Всички</button>
+          <button class="filter" data-filter="c2c">C2C</button>
+          <button class="filter" data-filter="b2c">B2C</button>
+          <button class="filter" data-filter="verified">Проверени</button>
+        </div>
+      </section>
+
+      <section class="product-grid" aria-live="polite">
+        <article class="product-card" data-kind="c2c verified">
+          <div class="product-visual coat"></div>
+          <div class="product-meta">
+            <span class="pill">C2C · Verified</span>
+            <h3>Вълнено палто</h3>
+            <p>Размер M · София</p>
+            <div class="price-row"><strong>€64</strong><span>Buyer protection</span></div>
+          </div>
+        </article>
+        <article class="product-card" data-kind="b2c verified">
+          <div class="product-visual blazer"></div>
+          <div class="product-meta">
+            <span class="pill">B2C · Boutique</span>
+            <h3>Структурирано сако</h3>
+            <p>Размер S-L · Берлин</p>
+            <div class="price-row"><strong>€89</strong><span>VAT ready</span></div>
+          </div>
+        </article>
+        <article class="product-card" data-kind="c2c">
+          <div class="product-visual denim"></div>
+          <div class="product-meta">
+            <span class="pill">C2C</span>
+            <h3>Vintage denim</h3>
+            <p>Размер 30 · Милано</p>
+            <div class="price-row"><strong>€42</strong><span>Return label</span></div>
+          </div>
+        </article>
+        <article class="product-card" data-kind="b2c">
+          <div class="product-visual dress"></div>
+          <div class="product-meta">
+            <span class="pill">B2C</span>
+            <h3>Черна рокля</h3>
+            <p>Размер XS-M · Париж</p>
+            <div class="price-row"><strong>€73</strong><span>Fast dispatch</span></div>
+          </div>
+        </article>
+      </section>
+
+      <section class="section workflow" id="sell">
+        <div class="section-heading">
+          <p class="eyebrow">Seller flow</p>
+          <h2>Качване, плащане, доставка</h2>
+        </div>
+        <div class="workflow-grid">
+          <article>
+            <span>01</span>
+            <h3>Профил и KYC</h3>
+            <p>C2C профили, B2C магазини, верификация и настройки за държава.</p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>Обява</h3>
+            <p>Състояние, размер, снимки, цена, език и автоматична валутна видимост.</p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3>Checkout</h3>
+            <p>Adyen-ready поток с PSD2, SCA и задържане на средства до потвърждение.</p>
+          </article>
+          <article>
+            <span>04</span>
+            <h3>Доставка</h3>
+            <p>DHL и Speedy етикети, проследяване, връщания и спорни случаи.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="trust-band" id="trust">
+        <div>
+          <p class="eyebrow">Compliance & trust</p>
+          <h2>Създадено за европейски пазар</h2>
+        </div>
+        <div class="trust-list">
+          <span>GDPR consent center</span>
+          <span>PSD2 / SCA checkout</span>
+          <span>Disputes & returns</span>
+          <span>Multilingual catalog</span>
+          <span>Multicurrency pricing</span>
+          <span>Seller risk scoring</span>
+        </div>
+      </section>
+
+      <section class="section admin-section" id="admin">
+        <div class="admin-copy">
+          <p class="eyebrow">Admin panel</p>
+          <h2>Контрол за екипа от първия ден</h2>
+          <p>
+            Управление на съдържание, потребители, поръчки, отчети, връщания и
+            търговски правила за различните държави.
+          </p>
+        </div>
+        <div class="dashboard" aria-label="Административен панел">
+          <div class="dash-top">
+            <strong>Operations</strong>
+            <span>Live</span>
+          </div>
+          <div class="dash-grid">
+            <div><span>Orders</span><strong>1,284</strong></div>
+            <div><span>Returns</span><strong>4.8%</strong></div>
+            <div><span>Sellers</span><strong>382</strong></div>
+            <div><span>GMV</span><strong>€96K</strong></div>
+          </div>
+          <div class="queue">
+            <div><span class="dot teal"></span> KYC review <strong>12</strong></div>
+            <div><span class="dot coral"></span> Disputes <strong>7</strong></div>
+            <div><span class="dot navy"></span> Pending payouts <strong>34</strong></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <strong>ReWear Europe</strong>
+      <span>New and pre-loved fashion · Secure payments · EU shipping and returns</span>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
